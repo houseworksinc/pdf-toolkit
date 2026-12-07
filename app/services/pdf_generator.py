@@ -17,7 +17,7 @@ from contextlib import contextmanager
 from io import BytesIO
 
 from PIL import Image
-from docxtpl import DocxTemplate, InlineImage
+from docform import DocxTemplate, InlineImage
 from docx import Document
 from docx.shared import Inches, Pt, RGBColor, Mm
 from docx.enum.text import WD_PARAGRAPH_ALIGNMENT
